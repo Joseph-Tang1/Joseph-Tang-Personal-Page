@@ -231,8 +231,8 @@
         "src": "/assets/img/research/predictive-uncertainty.png",
         "caption": "Two equally weighted models can produce one bit of predictive entropy through uncertainty within each model or through disagreement between them.",
         "alt": "Two binary classification examples. Both have one bit of predictive entropy. Models that each predict 0.5 have one bit of expected entropy. Models that predict 0 and 1 have one bit of mutual information.",
-        "width": 1400,
-        "height": 1050,
+        "width": 2100,
+        "height": 1575,
         "crop": false
       }
     ]
