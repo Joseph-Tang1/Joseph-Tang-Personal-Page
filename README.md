@@ -1,6 +1,6 @@
 # Joseph Tang — Academic Website
 
-A personal academic website built with [al-folio](https://github.com/alshedivat/al-folio) and Jekyll. English throughout, with a muted sage and warm-white palette, five research projects, original project figures, and a downloadable CV. No Publications section.
+A personal academic website built with [al-folio](https://github.com/alshedivat/al-folio) and Jekyll. English throughout, with a muted sage and warm-white palette, research and course projects, project figures, and a downloadable CV. No Publications section.
 
 ## Preview locally
 

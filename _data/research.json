@@ -211,5 +211,30 @@
         "crop": false
       }
     ]
+  },
+  {
+    "id": "predictive-uncertainty",
+    "short_title": "Predictive uncertainty",
+    "title": "A Survey on Predictive Uncertainty from an Information-Theoretic Perspective in ML",
+    "institution": "University of California, Berkeley, United States",
+    "date": "Sep–Dec 2025",
+    "role": "EE 229A Course Project · Advisor: Prof. Kannan Ramchandran",
+    "description": "I co-authored a survey of aleatoric, epistemic, and distributional uncertainty in machine learning. We explained how predictive entropy separates into the expected uncertainty within individual models and the disagreement across models, measured by mutual information.",
+    "detail": "We compared variational inference, Monte Carlo dropout, and deep ensembles as practical approaches to Bayesian model averaging. Maximizing the evidence lower bound (ELBO) minimizes reverse KL divergence to the posterior and can favor a single mode, while independently trained ensemble members can explore several. We also reviewed probabilistic safety constraints in autonomous driving and the use of semantic entropy to flag possible hallucinations in large language models.",
+    "topics": [
+      "Uncertainty quantification",
+      "Information theory",
+      "Bayesian model averaging"
+    ],
+    "figures": [
+      {
+        "src": "/assets/img/research/predictive-uncertainty.png",
+        "caption": "Two equally weighted models can produce one bit of predictive entropy through uncertainty within each model or through disagreement between them.",
+        "alt": "Two binary classification examples. Both have one bit of predictive entropy. Models that each predict 0.5 have one bit of expected entropy. Models that predict 0 and 1 have one bit of mutual information.",
+        "width": 1400,
+        "height": 1050,
+        "crop": false
+      }
+    ]
   }
 ]
