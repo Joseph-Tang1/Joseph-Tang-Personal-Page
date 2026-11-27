@@ -34,6 +34,7 @@
       {% if project.detail %}<p>{{ project.detail }}</p>{% endif %}
       <div class="project-topics" aria-label="Research topics">{% for topic in project.topics %}<span>{{ topic }}</span>{% endfor %}</div>
       {% if project.proposal %}<a class="text-link proposal-link" href="{{ project.proposal | relative_url }}">Read the research proposal <span aria-hidden="true">↗</span><span class="file-format">PDF</span></a>{% endif %}
+      {% if project.report %}<a class="text-link proposal-link" href="{{ project.report | relative_url | uri_escape }}">Read the course report <span aria-hidden="true">↗</span><span class="file-format" aria-hidden="true">PDF</span></a>{% endif %}
     </div>
   </article>
 {% endfor %}
