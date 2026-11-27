@@ -9,7 +9,9 @@
             <img src="{{ figure.src | relative_url }}" alt="{{ figure.alt | escape }}" loading="lazy" decoding="async" width="{{ figure.width }}" height="{{ figure.height }}">
             <span class="zoom-hint" aria-hidden="true">View figure ↗</span>
           </a>
-          <figcaption>{{ figure.caption }}</figcaption>
+          <figcaption>{{ figure.caption }}{% if figure.source_url %}
+            <br><a href="{{ figure.source_url | escape }}">{{ figure.source | escape }}</a>{% if figure.license_url %} · <a href="{{ figure.license_url | escape }}" rel="license">{{ figure.license | escape }}</a>{% endif %}
+          {% endif %}</figcaption>
         </figure>
       {% endfor %}
       </div>

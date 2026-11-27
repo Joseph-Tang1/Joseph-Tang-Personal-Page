@@ -228,11 +228,27 @@
     ],
     "figures": [
       {
-        "src": "/assets/img/research/predictive-uncertainty.png",
-        "caption": "Two equally weighted models can produce one bit of predictive entropy through uncertainty within each model or through disagreement between them.",
-        "alt": "Two binary classification examples. Both have one bit of predictive entropy. Models that each predict 0.5 have one bit of expected entropy. Models that predict 0 and 1 have one bit of mutual information.",
-        "width": 2100,
-        "height": 1575,
+        "src": "/assets/img/research/uncertainty-taxonomy.png",
+        "caption": "Data, model, and distributional uncertainty in regression and classification.",
+        "alt": "Six panels compare noisy observations, disagreement between fitted models, and predictions outside the training distribution for regression and classification.",
+        "source": "Gawlikowski et al. (2023), Fig. 1",
+        "source_url": "https://doi.org/10.1007/s10462-023-10562-9",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 1418,
+        "height": 951,
+        "crop": false
+      },
+      {
+        "src": "/assets/img/research/uncertainty-features.png",
+        "caption": "In this example, a second feature separates two classes that overlap when only the first feature is observed.",
+        "alt": "Red crosses and black circles overlap along the first feature axis. With a second feature, they form two separate groups.",
+        "source": "Hüllermeier and Waegeman (2021), Fig. 5",
+        "source_url": "https://doi.org/10.1007/s10994-021-05946-3",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 2312,
+        "height": 699,
         "crop": false
       }
     ]
