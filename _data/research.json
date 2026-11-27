@@ -219,7 +219,7 @@
     "institution": "University of California, Berkeley, United States",
     "date": "Sep–Dec 2025",
     "role": "EE 229A Course Project · Advisor: Prof. Kannan Ramchandran",
-    "report": "/ee229a.pdf",
+    "report": "/A_Survey_on_Predictive_Uncertainty_from_an_Information-Theoretic_Perspective_in_ML.pdf",
     "description": "I co-authored a survey of aleatoric, epistemic, and distributional uncertainty in machine learning. We explained how predictive entropy separates into the expected uncertainty within individual models and the disagreement across models, measured by mutual information.",
     "detail": "We compared variational inference, Monte Carlo dropout, and deep ensembles as practical approaches to Bayesian model averaging. Maximizing the evidence lower bound (ELBO) minimizes reverse KL divergence to the posterior and can favor a single mode, while independently trained ensemble members can explore several. We also reviewed probabilistic safety constraints in autonomous driving and the use of semantic entropy to flag possible hallucinations in large language models.",
     "topics": [
